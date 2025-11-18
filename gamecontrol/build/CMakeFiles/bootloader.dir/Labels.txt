@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+C:/Users/Jonthan_NitroV/Documents/Cuatrimestre 9/Profe Emanuel/ESP32/control-game/gamecontrol/build/CMakeFiles/bootloader
+C:/Users/Jonthan_NitroV/Documents/Cuatrimestre 9/Profe Emanuel/ESP32/control-game/gamecontrol/build/CMakeFiles/bootloader.rule
+C:/Users/Jonthan_NitroV/Documents/Cuatrimestre 9/Profe Emanuel/ESP32/control-game/gamecontrol/build/CMakeFiles/bootloader-complete.rule
+C:/Users/Jonthan_NitroV/Documents/Cuatrimestre 9/Profe Emanuel/ESP32/control-game/gamecontrol/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+C:/Users/Jonthan_NitroV/Documents/Cuatrimestre 9/Profe Emanuel/ESP32/control-game/gamecontrol/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+C:/Users/Jonthan_NitroV/Documents/Cuatrimestre 9/Profe Emanuel/ESP32/control-game/gamecontrol/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+C:/Users/Jonthan_NitroV/Documents/Cuatrimestre 9/Profe Emanuel/ESP32/control-game/gamecontrol/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+C:/Users/Jonthan_NitroV/Documents/Cuatrimestre 9/Profe Emanuel/ESP32/control-game/gamecontrol/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+C:/Users/Jonthan_NitroV/Documents/Cuatrimestre 9/Profe Emanuel/ESP32/control-game/gamecontrol/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+C:/Users/Jonthan_NitroV/Documents/Cuatrimestre 9/Profe Emanuel/ESP32/control-game/gamecontrol/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
